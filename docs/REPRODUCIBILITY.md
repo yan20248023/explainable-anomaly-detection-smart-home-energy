@@ -124,3 +124,7 @@ For additional publication and provenance details, consult:
 - `docs/PUBLICATION_AUDIT.md`
 - `docs/RELEASE_CHECKLIST.md`
 - `evidence/evidence_manifest.json`
+
+## Licensing
+
+See `LICENSING.md` for the proposed licensing scope and the applicable third-party exclusions. The licensing proposal does not change the reproducibility limitations or dataset access requirements described above.
