@@ -127,4 +127,4 @@ For additional publication and provenance details, consult:
 
 ## Licensing
 
-See `LICENSING.md` for the proposed licensing scope and the applicable third-party exclusions. The licensing proposal does not change the reproducibility limitations or dataset access requirements described above.
+See `LICENSING.md` for the licensing scope and the applicable third-party exclusions. The licensing arrangement does not change the reproducibility limitations or dataset access requirements described above.
