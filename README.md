@@ -55,4 +55,4 @@ The consolidated evidence is automatically checked using GitHub Actions and `scr
 
 ## Licensing
 
-The proposed licensing arrangement for adoption on the default branch is MIT for original research code and associated software documentation, and CC BY 4.0 for original licensable experimental evidence. See [LICENSE](LICENSE), [evidence licensing notice](evidence/LICENSE.md), and [licensing scope](LICENSING.md). Third-party material remains subject to its own terms. The thesis manuscript is excluded. The proposal is subject to confirmation of the relevant rights.
+Original research code and associated software documentation are licensed under MIT, and original licensable experimental evidence is licensed under CC BY 4.0. See [LICENSE](LICENSE), [evidence licensing notice](evidence/LICENSE.md), and [licensing scope](LICENSING.md). Third-party material remains subject to its own terms. The thesis manuscript is excluded. These grants are limited to rights held by the licensor; applicable institutional and third-party rights remain unaffected.
