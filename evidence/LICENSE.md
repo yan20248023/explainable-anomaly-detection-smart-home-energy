@@ -1,6 +1,6 @@
-# Proposed evidence license — CC BY 4.0
+# Evidence license — CC BY 4.0
 
-Upon adoption on the default branch, the original, licensable experimental
+The original, licensable experimental
 evidence in this directory is made available under the Creative Commons
 Attribution 4.0 International license (CC BY 4.0):
 https://creativecommons.org/licenses/by/4.0/
