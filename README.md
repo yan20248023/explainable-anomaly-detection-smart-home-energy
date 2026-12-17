@@ -53,4 +53,6 @@ The repository includes the verified consolidated explanation-stability evidence
 
 The consolidated evidence is automatically checked using GitHub Actions and `scripts/audit_stability.py`. These checks validate the archived explanation results and their internal numerical consistency; they do not retrain the anomaly detectors or establish the physical correctness of detected anomalies.
 
-> **License and rights:** No open-source license is granted for this repository at this stage. The material is provided for academic inspection; reuse and redistribution require authorization from the relevant rights holders, except where otherwise permitted by applicable law or GitHub's terms. Third-party software and dataset licenses remain with their respective owners.
+## Licensing
+
+Original research code and associated software documentation are licensed under MIT, and original licensable experimental evidence is licensed under CC BY 4.0. See [LICENSE](LICENSE), [evidence licensing notice](evidence/LICENSE.md), and [licensing scope](LICENSING.md). Third-party material remains subject to its own terms. The thesis manuscript is excluded. These grants are limited to rights held by the licensor; applicable institutional and third-party rights remain unaffected.

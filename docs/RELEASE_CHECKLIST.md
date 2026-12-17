@@ -18,7 +18,9 @@
 
 - [ ] Complete a final manual review of notebook source code and repository contents for sensitive information.
 - [x] Record supervisor approval to make the research repository public and cite it in the thesis (institutional ownership has not been independently adjudicated).
-- [x] Document the initial licensing decision: no open-source license is granted.
+- [x] Document the initial public-release licensing decision (no open-source license).
+- [x] Prepare and publish the MIT and CC BY 4.0 licensing notices requested by the supervisor, with the repository owner's authorization and explicit scope limitations.
+- [ ] Confirm any applicable institutional or third-party ownership requirements; authorization to edit the repository does not independently establish those rights.
 - [x] Verify the uploaded archive and evidence for obvious credentials, private datasets, and fitted model artifacts (automated screening does not replace manual source review).
 - [ ] Confirm that all repository documentation accurately describes the released contents.
 

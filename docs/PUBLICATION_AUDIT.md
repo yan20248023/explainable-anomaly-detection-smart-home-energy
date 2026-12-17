@@ -22,7 +22,7 @@
 ## Required independent approvals
 
 - The thesis supervisor has approved making the repository public and citing it in the thesis. This records supervisor permission; it is not an independent determination of institutional intellectual-property ownership.
-- Initial public-release licensing decision: no open-source license. Reuse and redistribution rights are not affirmatively granted; third-party licenses remain applicable.
+- The initial public release did not grant an open-source license. The December 2026 licensing update provides MIT for original code and CC BY 4.0 for original licensable evidence, limited to rights held by the licensor. See `LICENSING.md`; third-party terms remain applicable.
 - Check source dataset terms before redistributing any derived time series or large source data; no datasets are included by default.
 - Review every staged notebook for accidental personal details or other sensitive strings not caught by automated scanning.
 - Validate repository ownership and public-visibility settings.
